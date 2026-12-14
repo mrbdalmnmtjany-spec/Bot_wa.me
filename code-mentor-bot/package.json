@@ -1,0 +1,23 @@
+{
+  "name": "code-mentor-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Arabic-first programming helper for a WhatsApp group",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/commands.js && node --check src/ai.js && node --check src/students.js" 
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.1",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.2.1": true,
+    "protobufjs@7.6.6": true
+  }
+}
